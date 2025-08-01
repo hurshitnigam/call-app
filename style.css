@@ -1,0 +1,255 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    background-color: #F7F7F7;
+    color: black;
+    position: relative;
+}
+
+.form-container {
+    display: none;
+    position: absolute;
+    flex-direction: column;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    width: 30%;
+    padding: 20px;
+    z-index: 999;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-container h2 {
+    margin-bottom: 5px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+.form input[type="text"] {
+    font-size: 15px;
+    background-color: #FFFFFF;
+    outline: none;
+    border: 1px solid black;
+    color: black;
+    border-radius: 15px;
+    padding: 10px 15px;
+    width: 100%;
+}
+
+
+.form .category {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: flex-start;
+    margin-top: 10px;
+}
+
+input[type="radio"] {
+    accent-color: black;
+}
+
+
+.form .category label {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 8px 12px;
+    border-radius: 15px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#Emergency {
+    color: #CA3B3B;
+    border: 1px solid #CA3B3B;
+}
+
+#Important {
+    color: orangered;
+    border: 1px solid orangered;
+}
+
+#Urgent {
+    color: purple;
+    border: 1px solid purple;
+}
+
+#NoRush {
+    color: gray;
+    border: 1px solid gray;
+}
+
+
+.create {
+    background-color: #141414;
+    color: white;
+    border-radius: 15px;
+    padding: 10px 15px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+.closeForm {
+    background-color: #CA3B3B;
+    color: white;
+    border-radius: 15px;
+    padding: 10px 15px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+.note-container {
+    display: flex;
+    gap: 20px;
+    position: absolute;
+    align-items: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.note-container .left-icons {
+    display: flex;
+    flex-direction: column;
+    font-size: 16px;
+    gap: 20px;
+}
+
+.note-container .left-icons .ri-add-line,
+.ri-arrow-up-line,
+.ri-arrow-down-line {
+    background-color: #FFFFFF;
+    border-radius: 25px;
+    padding: 8px;
+}
+
+.note-container .stack {
+    position: relative;
+    width: 320px;
+    height: 280px;
+}
+
+.note-container .stack .card {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.note-container .stack .card:nth-child(1) {
+    top: 0px;
+    z-index: 3;
+}
+
+.note-container .stack .card:nth-child(2) {
+    top: 10px;
+    z-index: 2;
+}
+
+.note-container .stack .card:nth-child(3) {
+    top: 20px;
+    z-index: 1;
+}
+
+.note-container .stack .img-container {
+    width: 280px;
+    height: 100px;
+    border-radius: px;
+    overflow: hidden;
+}
+
+.note-container .stack .img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit:cover;
+    object-position: top-bottom;
+}
+
+.note-container .stack .name h4 {
+    margin-top: 25px;
+    font-size: 20px;
+}
+
+.note-container .stack .name .details {
+    opacity: 0.5;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.note-container .stack .buttons {
+    display: flex;
+    margin-top: 15px;
+    gap: 10px;
+}
+
+.note-container .stack .buttons .callbtn {
+    font-size: 14px;
+    background-color: #141414;
+    color: #FFFFFF;
+    padding: 3px 8px;
+    border-radius: 25px;
+    outline: none;
+    border: none;
+}
+
+.note-container .stack .buttons .callbtn i {
+    margin-right: 4px;
+}
+
+.note-container .stack .buttons .messagebtn {
+    font-size: 14px;
+    background-color: #E5E5E5;
+    color: #141414;
+    padding: 3px 8px;
+    border-radius: 25px;
+    outline: none;
+    border: none;
+}
+
+.note-container .right-colors {
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+    gap: 20px;
+}
+
+.note-container .right-colors .black {
+    color: #141414;
+}
+
+.note-container .right-colors .purple {
+    color: #A456F7;
+}
+
+.note-container .right-colors .orange {
+    color: #F9943E;
+}
+
+.note-container .right-colors .green {
+    color: #0CB9A4;
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="form-container">
+        <h2>New Call</h2>
+        <form class="form">
+            <label>Image URL</label>
+            <input required type="text" placeholder="https://example.com/photo.jpg">
+
+            <label>Full Name</label>
+            <input required type="text" placeholder="Enter full name">
+
+            <label>Home Town</label>
+            <input required type="text" placeholder="Enter home town">
+
+            <label>Purpose</label>
+            <input required type="text" placeholder="e.g., quick appointment note">
+
+            <label for="Category">Category</label>
+            <div class="category">
+                <label id="Emergency"><input required type="radio" name="purpose" value="Emergency">Emergency</label>
+                <label id="Important"><input required type="radio" name="purpose" value="Important">Important</label>
+                <label id="Urgent"><input required type="radio" name="purpose" value="Urgent">Urgent</label>
+                <label id="NoRush"><input required type="radio" name="purpose" value="No Rush">No Rush</label><br>
+            </div>
+            <button class="create">Create</button>
+            <button class="closeForm">Close</button>
+        </form>
+    </div>
+    <div class="note-container">
+        <div class="left-icons">
+            <i id="add-note" class="ri-add-line"></i>
+            <i class="ri-arrow-up-line upBtn"></i>
+            <i class="ri-arrow-down-line downBtn"></i>
+        </div>
+        <div class="stack">
+        </div>
+        <div class="right-colors">
+            <i class="ri-circle-fill black"></i>
+            <i class="ri-circle-fill purple"></i>
+            <i class="ri-circle-fill orange"></i>
+            <i class="ri-circle-fill green"></i>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
